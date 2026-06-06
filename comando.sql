@@ -1,0 +1,11 @@
+CREATE DATABASE DigitalPaper;
+
+USE DigitalPaper;
+
+CREATE TABLE produto(
+id_produto INT PRIMARY KEY AUTO_INCREMENT,
+preco DECIMAL (10,2) NOT NULL,
+tipo VARCHAR (50) NOT NULL
+);
+
+SELECT * FROM produto;
